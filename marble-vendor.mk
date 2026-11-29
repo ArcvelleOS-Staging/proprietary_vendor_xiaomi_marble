@@ -914,7 +914,6 @@ PRODUCT_PACKAGES += \
     libcamxtintlessalgo \
     libceres \
     libchilog \
-    libclient2slpi.notifier \
     libcolortempmode \
     libcom.qti.chinodeutils \
     libcom.xiaomi.debug \
